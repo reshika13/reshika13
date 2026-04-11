@@ -1,6 +1,6 @@
 <!-- Profile Header -->
-<h1 align="center">✨ Hey there, I'm <span style="color:#f06292;">Reshika Mabo</span> 👋</h1>
-<h3 align="center">🎨 Aspiring Frontend Developer | Creative Designer | Tech Explorer 🌸</h3>
+<h1 align="center"> Hey there, I'm <span style="color:#f06292;">Reshika Mabo</span> </h1>
+<h3 align="center"> Aspiring Frontend Developer | Creative Designer | Tech Explorer </h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=reshika13&style=flat-square&color=ffb6c1" alt="Profile views"/>
