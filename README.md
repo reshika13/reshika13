@@ -53,7 +53,7 @@ I am particularly interested in creating clean, intuitive digital experiences an
 
 ### Contact
 <p align="center">
-  <a href="#" target="_blank">LinkedIn</a> •
+  <a href="https://www.linkedin.com/in/reshika-mabo-764791278/" target="_blank">LinkedIn</a> •
   <a href="mailto:reshikamabo@gmail.com">Email</a>
 </p>
 
